@@ -1,4 +1,6 @@
+.gitignore
 .env
 texttwin.db
 .venv/
 __pycache__/
+.vscode/
